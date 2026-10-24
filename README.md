@@ -8,6 +8,8 @@ Event ingestion, routing, and real-time delivery for educational platforms. Publ
 ![License](https://img.shields.io/badge/License-MIT-yellow)
 ![Tests](https://img.shields.io/badge/Tests-45_passing-purple)
 
+Part of [AdaptiveTest developer API](https://adaptivetest.io/developers), built by Desert's Edge Solutions.
+
 ## Features
 
 - **REST + WebSocket Ingestion** — publish events via HTTP or high-frequency WebSocket connections
